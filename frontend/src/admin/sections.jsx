@@ -84,38 +84,12 @@ function AboutEditor({ value, onChange }) {
   );
 }
 
-/* ---------------------------------------------------------------- Venues */
+/* ---------------------------------------------------------------- Genres */
 
-function VenuesEditor({ value, onChange }) {
-  return (
-    <Card title="Venues played" description="Shown as tags in the “Played at” section. Add a highlight (like “Resident DJ”) to make a venue stand out in orange.">
-      <ListEditor
-        items={value}
-        onChange={onChange}
-        newItem={() => ({ name: '', note: '' })}
-        itemTitle={(v) => v.name || 'New venue'}
-        addLabel="Add venue"
-        compact
-        renderItem={(v, up) => (
-          <div className="grid gap-3 sm:grid-cols-2">
-            <TextInput label="Venue name" value={v.name} onChange={(x) => up({ ...v, name: x })} placeholder="Club name" />
-            <TextInput label="Highlight (optional)" value={v.note} onChange={(x) => up({ ...v, note: x })} placeholder="e.g. Resident DJ" />
-          </div>
-        )}
-      />
-    </Card>
-  );
-}
-
-/* ----------------------------------------------------------------- Sound */
-
-function SoundEditor({ genres, sound, setGenres, setSound }) {
+function GenresEditor({ genres, setGenres }) {
   return (
     <>
-      <Card title="Intro">
-        <TextArea label="Intro text" rows={3} max={300} value={sound.intro} onChange={(v) => setSound({ ...sound, intro: v })} />
-      </Card>
-      <Card title="Genres" description="Listed big in “The Sound”, scrolled in the orange ticker, and shown at the top of the homepage. Order matters.">
+      <Card title="Genres" description="Scrolled in the orange ticker, and shown at the top of the homepage. Order matters.">
         <ListEditor
           items={genres}
           onChange={setGenres}
@@ -416,13 +390,7 @@ function HistoryEditor({ draft, loadDraft }) {
 export const SECTIONS = [
   { key: 'hero', label: 'Home', anchor: 'top', render: (d, s) => <HeroEditor value={d.hero} onChange={(v) => s('hero', v)} /> },
   { key: 'about', label: 'About', anchor: 'about', render: (d, s) => <AboutEditor value={d.about} onChange={(v) => s('about', v)} /> },
-  { key: 'venues', label: 'Venues', anchor: 'venues', render: (d, s) => <VenuesEditor value={d.venues} onChange={(v) => s('venues', v)} /> },
-  {
-    key: 'sound',
-    label: 'Sound',
-    anchor: 'sound',
-    render: (d, s) => <SoundEditor genres={d.genres} sound={d.sound} setGenres={(v) => s('genres', v)} setSound={(v) => s('sound', v)} />,
-  },
+  { key: 'genres', label: 'Genres', anchor: 'top', render: (d, s) => <GenresEditor genres={d.genres} setGenres={(v) => s('genres', v)} /> },
   { key: 'radio', label: 'Radio', anchor: 'radio', render: (d, s) => <RadioEditor value={d.radio} onChange={(v) => s('radio', v)} /> },
   { key: 'sets', label: 'Sets', anchor: 'sets', render: (d, s) => <SetsEditor value={d.sets} onChange={(v) => s('sets', v)} /> },
   { key: 'gallery', label: 'Gallery', anchor: 'gallery', render: (d, s) => <GalleryEditor value={d.gallery} onChange={(v) => s('gallery', v)} /> },

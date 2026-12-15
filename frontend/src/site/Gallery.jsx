@@ -17,7 +17,7 @@ export default function Gallery() {
   const { gallery: GALLERY, links: LINKS, handles } = useContent();
   return (
     <section id="gallery" className="py-16 sm:py-24 md:py-36">
-      <SectionHead index="06" label="Gallery" title="On the Floor" aside="Jaipur & around" />
+      <SectionHead index="04" label="Gallery" title="On the Floor" aside="Jaipur & around" />
 
       <div className="gutter mx-auto mt-12 grid max-w-site grid-cols-2 gap-2 md:grid-cols-12 md:gap-3">
         {GALLERY.map((img, i) => (

@@ -48,12 +48,12 @@ export const DEFAULT_CONTENT = {
     ],
   },
   venues: [
-    { name: 'Amano', note: 'F/R Resident DJ' },
-    { name: 'Paro', note: '' },
-    { name: 'Dyore', note: '' },
-    { name: 'Savanna', note: '' },
+    { name: 'Amano' },
+    { name: 'Paro' },
+    { name: 'Dyore' },
+    { name: 'Savanna' },
     { name: "Garrison's", note: '' },
-    { name: 'HOP (House of People)', note: '' },
+    { name: 'HOP (House of People)' },
     { name: "D'SURA", note: '' },
   ],
   genres: [
@@ -66,7 +66,7 @@ export const DEFAULT_CONTENT = {
   ],
   sound: {
     intro:
-      'Groove first, then energy. Sets move between deep and driving, from the first record to the last, built around the room rather than a fixed playlist.',
+      'Deep cuts. Heavy grooves. Broken rhythms. Warm frequencies and sub weight, swinging drums and sweet vocals. Records dug up from everywhere, selected with intention and cut for the floor. Made for the long blend, made to move.',
   },
   radio: {
     intro:

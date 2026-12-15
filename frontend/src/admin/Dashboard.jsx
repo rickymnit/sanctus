@@ -135,7 +135,7 @@ export default function Dashboard({ session, onLogout }) {
   const section = SECTIONS.find((s) => s.key === active);
   const changed = useMemo(() => {
     if (!draft || !published) return new Set();
-    const keys = { hero: ['hero'], about: ['about'], venues: ['venues'], sound: ['sound', 'genres'], radio: ['radio'], sets: ['sets'], gallery: ['gallery'], booking: ['booking'], contact: ['contact', 'links', 'handles'] };
+    const keys = { hero: ['hero'], about: ['about'], genres: ['genres'], radio: ['radio'], sets: ['sets'], gallery: ['gallery'], booking: ['booking'], contact: ['contact', 'links', 'handles'] };
     return new Set(Object.entries(keys).filter(([, ks]) => ks.some((k) => JSON.stringify(draft[k]) !== JSON.stringify(published[k]))).map(([s]) => s));
   }, [draft, published]);
 
