@@ -46,7 +46,6 @@ export const DEFAULT_CONTENT = {
     ].join('\n\n'),
     roles: ['DJ', 'Producer', 'Selecta'],
     facts: [
-      { label: 'Resident', value: 'Amano (F/R Resident DJ)' },
       { label: 'Shows', value: 'SANCTÜS Radio, on Mixcloud & YouTube' },
       { label: 'Plays', value: 'Clubs, house parties, sundowners, festivals' },
     ],

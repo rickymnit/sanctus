@@ -75,7 +75,7 @@ function AboutEditor({ value, onChange }) {
           renderItem={(f, up) => (
             <div className="grid gap-3 sm:grid-cols-[10rem_1fr]">
               <TextInput label="Label" value={f.label} onChange={(v) => up({ ...f, label: v })} placeholder="Resident" />
-              <TextInput label="Text" value={f.value} onChange={(v) => up({ ...f, value: v })} placeholder="Amano (F/R Resident DJ)" />
+              <TextInput label="Text" value={f.value} onChange={(v) => up({ ...f, value: v })} placeholder="Clubs, house parties, festivals" />
             </div>
           )}
         />
