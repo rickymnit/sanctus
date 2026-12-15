@@ -64,7 +64,7 @@ export const DEFAULT_CONTENT = {
     { name: 'UK Bass' },
     { name: 'UK Garage' },
     { name: 'Drum & Bass' },
-    { name: 'HardGroove' },
+    { name: 'Techno' },
     { name: 'Global Edits' },
   ],
   sound: {
