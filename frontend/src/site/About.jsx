@@ -31,9 +31,21 @@ export default function About() {
         </Reveal>
 
         <div className="md:col-span-7 md:pl-8 lg:pl-16">
-          <Reveal as="p" className="text-[clamp(1.15rem,1.6vw,1.6rem)] font-medium leading-[1.4] tracking-tight">
-            {about.lead}
-          </Reveal>
+          {String(about.lead || '')
+            .split(/\n\s*\n/)
+            .map((para) => para.trim())
+            .filter(Boolean)
+            .map((para, i) =>
+              i === 0 ? (
+                <Reveal key={i} as="p" className="text-[clamp(1.15rem,1.6vw,1.6rem)] font-medium leading-[1.4] tracking-tight">
+                  {para}
+                </Reveal>
+              ) : (
+                <Reveal key={i} as="p" className="mt-5 max-w-[62ch] text-base leading-relaxed text-bone-dim sm:text-lg">
+                  {para}
+                </Reveal>
+              )
+            )}
 
           <Reveal as="dl" delay={0.15} className="mt-12">
             {facts.map(({ label: k, value: v }) => (

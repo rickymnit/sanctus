@@ -61,7 +61,7 @@ function AboutEditor({ value, onChange }) {
         />
       </Card>
       <Card title="Bio">
-        <TextArea label="Bio" rows={9} max={1200} value={value.lead} onChange={(v) => set({ lead: v })} help="The main paragraph next to the portrait. Around 80–150 words reads best." />
+        <TextArea label="Bio" rows={14} max={2000} value={value.lead} onChange={(v) => set({ lead: v })} help="Shown next to the portrait. Leave a blank line between paragraphs; the first one is shown large." />
         <ChipList label="Roles" value={value.roles} onChange={(v) => set({ roles: v })} help="Shown at the top of the homepage and in the facts list." />
       </Card>
       <Card title="Quick facts" description="The list under the bio. “Based” (from Contact) and “Roles” are added automatically at the top.">

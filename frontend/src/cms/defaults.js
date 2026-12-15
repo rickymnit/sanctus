@@ -38,8 +38,12 @@ export const DEFAULT_CONTENT = {
     portrait: '/img/portrait-red.webp',
     portraitAlt: 'Portrait of SANCTÜS with headphones around his neck against a deep red backdrop',
     focus: '50% 35%',
-    lead:
-      'SANCTÜS is a Jaipur-based DJ, producer and selecta exploring the evolving sounds of electronic music. Moving between House, UK Garage, Drum & Bass, HardGroove and UK Bass, his sets bring together underground sounds, unexpected transitions and carefully curated global edits. Driven by rhythm, energy and an instinct for storytelling, SANCTÜS approaches every set as a journey rather than a genre. Blending deep selections with high-energy moments, his sound is rooted in underground culture while remaining open to the unexpected. From intimate sessions to late-night dancefloors, the focus remains the same: discovering sounds, creating connections and leaving a lasting impression.',
+    lead: [
+      'SANCTÜS is a Bombay-born, Jaipur-based DJ, producer and selecta crafting immersive electronic music. House is his first love, and from there his sets move through UK Bass, UKG, Drum & Bass and Techno. Along the way he weaves in curated global edits, from percussion-led Afro and Latin grooves to soulful liquid rollers that tip into jungle.',
+      "By day an AI engineer, SANCTÜS brings a systems builder's mind to the booth. He reads the dancefloor like a living network, finds hidden patterns between records, and engineers tension and release with intent rather than impulse. No set is ever a single genre. Each is a journey, balancing musical depth with crowd connection across club nights, house parties, sundowners and festivals.",
+      'In the studio, a core 909 kit is his weapon of choice. Its punchy kicks, crisp hats and driving claps form the backbone of his original productions and edits.',
+      'Beyond the booth, he hosts SANCTÜS Radio, a mix series where each episode dives into a different left-field corner of electronic music.',
+    ].join('\n\n'),
     roles: ['DJ', 'Producer', 'Selecta'],
     facts: [
       { label: 'Resident', value: 'Amano (F/R Resident DJ)' },
